@@ -154,6 +154,11 @@ while True:
             col = 4
             matriz = [None] * fil
 
+            for f in range(fil):
+                matriz[f] = [0]*col
+                for c in range(col):
+                    matriz[f][c] = int(input(f"Ingrese el valor para la posición ({f + 1}, {c + 1}): "))
+
             print(f"\n\n=={'MATRIZ ORIGINAL':^30}==\n")
             print("   ", end="")
             for i in range(col):
@@ -161,10 +166,8 @@ while True:
             print()
 
             for f in range(fil):
-                matriz[f] = [0]*col
                 print(f"F{f + 1:<2}", end="")
                 for c in range(col):
-                    matriz[f][c] = int(input(f"Ingrese el valor para la posición ({f + 1}, {c + 1}): "))
                     print(f"{matriz[f][c]:<4}", end="")
                 print()
 
