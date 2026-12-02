@@ -1,7 +1,11 @@
-def potencia():
-    num= int(input("Ingresa un numero para elevar a una potencia: "))
-    pot = int(input("Ingresa la potencia para ese numero: "))
-    elev = num ** pot
-    print(elev)
+#Funcion que calcula el area de un rectangulo
+def area(base, altura):
+    area = base*altura
+    print(area)
 
-potencia()
+
+#----------------------Programa principal------------------------
+base = float(input("Ingresa la base del rectangulo: "))
+altura = float(input("Ingresa la altura del rectangulo: "))
+
+area(base, altura)
